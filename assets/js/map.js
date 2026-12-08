@@ -201,8 +201,8 @@ function initMap() {
     const a = document.createElement('div');
     a.className = 'ms-attrib';
     a.textContent = YANDEX_KEY
-      ? '© Яндекс Карты · Тарифы: ФАС / Росстат'
-      : '© OpenStreetMap · Тарифы: ФАС / Росстат';
+      ? '© Яндекс Карты · Тарифы: региональные регуляторы'
+      : '© OpenStreetMap · Тарифы: региональные регуляторы';
     stage0.appendChild(a);
   }
 
@@ -831,7 +831,7 @@ function renderToplist() {
   const sorted = [...state.regions].sort((a, b) =>
     state.toplistMode === 'expensive' ? b.bill - a.bill : a.bill - b.bill
   ).slice(0, 5);
-  const avg = 5700;
+  const avg = 8616;
 
   t.innerHTML = sorted.map((r, i) => {
     const diff = Math.round((r.bill - avg) / avg * 100);
